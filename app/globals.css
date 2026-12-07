@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: Arial, sans-serif;
+  --font-display: Arial, sans-serif;
+
+  /*
+    Finvora "deep water" theme: a pearl-white page with rounded deep-sea panels on it (like tanks set into a wall),
+    and an aqua glow that fades into sky blue.
+  */
+  /* Deep sea: the darkest one for the footer, then the panels */
+  --color-abyss: #021821;
+  --color-ink: #052433;
+  /* the deep sea, see-through: over the hero photo */
+  --color-ink-80: rgba(5, 36, 51, 0.84);
+  --color-ink-30: rgba(5, 36, 51, 0.3);
+  /* Aqua: the glow on dark panels and the buttons; deep aqua for text and icons on light backgrounds; a pale tint */
+  --color-aqua: #3ee8c9;
+  --color-aqua-deep: #077a72;
+  --color-aqua-soft: #dcf4ef;
+  /* Sky blue: where the aqua gradients end */
+  --color-sky: #5aa9ff;
+  --color-sky-deep: #1b65c4;
+  /* the amber stars */
+  --color-amber: #ffbf47;
+
+  /* Text */
+  --color-text: #33505e;
+  --color-text-soft: #4c6672;
+  --color-text-muted: #657c86;
+  --color-white: #ffffff;
+  --color-white-70: rgba(255, 255, 255, 0.74);
+
+  /* Backgrounds and borders */
+  --color-bg-main: #f4f8f7;
+  --color-bg-tint: #e6f0ee;
+  /* Shown on both sides of the page when the screen is wider than 1920px (or the browser is zoomed out). */
+  --color-bg-backdrop: #cfdfdd;
+  --color-border: #dae6e4;
+  --color-border-strong: #bccfcd;
+
+  /* Glass on the dark panels: the fill and its thin line */
+  --color-glass: rgba(255, 255, 255, 0.07);
+  --color-glass-line: rgba(255, 255, 255, 0.14);
+  /* frosted white: the header once the page scrolls */
+  --color-glass-light: rgba(255, 255, 255, 0.86);
+
+  /* Shadows, overlays and glows */
+  --color-shadow-strong: rgba(5, 36, 51, 0.22);
+  --color-overlay: rgba(2, 24, 33, 0.6);
+  --color-glow: rgba(62, 232, 201, 0.32);
+  --color-glow-sky: rgba(90, 169, 255, 0.28);
+  /* the ring around a form field in focus */
+  --color-ring: rgba(7, 122, 114, 0.16);
+}
+
+/* A bubble's column moves from the bottom of its panel to the top (100% = the panel's height) and fades at both ends */
+@keyframes bubble-rise {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  12%,
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-6%);
+    opacity: 0;
+  }
+}
+
+/* the bubble itself sways a little from side to side on its way up */
+@keyframes bubble-sway {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0.7rem 0;
+  }
+}
+
+/* the soft glows behind the dark panels drift slowly */
+@keyframes glow-drift {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(6%, 8%) scale(1.12);
+  }
+}
+
+/* the dot in a section label sends out a soft ring */
+@keyframes dot-pulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--color-glow);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 0.55em transparent;
+  }
+}

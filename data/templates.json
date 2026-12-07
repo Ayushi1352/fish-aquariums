@@ -1,0 +1,697 @@
+{
+  "common": {
+    "theme": {
+      "fonts": {
+        "primary": "var(--font-jakarta)",
+        "display": "var(--font-bricolage)"
+      }
+    },
+    "metadata": {
+      "title": "Finvora | Custom Aquariums, Aquascaping & Healthy Aquarium Fish",
+      "description": "Finvora designs and installs custom aquariums, creates planted aquascapes and reef tanks, delivers healthy quarantined fish and keeps every tank crystal clear with monthly care visits.",
+      "lang": "en"
+    },
+    "company": {
+      "logo": "/images/finvora-logo.png",
+      "logoLight": "/images/finvora-logo-light.png",
+      "logoAlt": "Finvora Aquariums & Aquascapes",
+      "logoWidth": 1621,
+      "logoHeight": 360,
+      "contactItems": [
+        {
+          "id": "phone",
+          "icon": "TbPhone",
+          "title": "Call Us",
+          "lines": [
+            "+1 0000000000"
+          ],
+          "url": "tel:+10000000000"
+        },
+        {
+          "id": "email",
+          "icon": "TbMail",
+          "title": "Email Us",
+          "lines": [
+            "info@xyz.com"
+          ],
+          "url": "mailto:info@xyz.com"
+        },
+        {
+          "id": "address",
+          "icon": "TbMapPin",
+          "title": "Aquarium Studio",
+          "lines": [
+            "123 Main Street,",
+            "New York, NY 10001"
+          ],
+          "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
+        },
+        {
+          "id": "hours",
+          "icon": "TbClock",
+          "title": "Open Hours",
+          "lines": [
+            "Mon–Sat: 10am–8pm",
+            "Sun: 11am–6pm"
+          ]
+        }
+      ]
+    },
+    "Footer": {
+      "description": "Custom aquariums, living aquascapes and healthy fish, set up in your home or office and cared for by aquarists who love the water as much as you do.",
+      "socialLabel": "Follow Finvora",
+      "socialLinks": [
+        {
+          "id": "instagram",
+          "icon": "FaInstagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": "facebook",
+          "icon": "FaFacebookF",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/"
+        },
+        {
+          "id": "youtube",
+          "icon": "FaYoutube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/"
+        },
+        {
+          "id": "whatsapp",
+          "icon": "FaWhatsapp",
+          "label": "WhatsApp",
+          "url": "https://wa.me/10000000000"
+        }
+      ],
+      "linkGroups": [
+        {
+          "id": "company",
+          "title": "Company",
+          "linkIds": [
+            "about",
+            "why",
+            "testimonials",
+            "faq"
+          ]
+        },
+        {
+          "id": "explore",
+          "title": "Explore",
+          "linkIds": [
+            "services",
+            "shop",
+            "#contact"
+          ]
+        }
+      ],
+      "contactTitle": "Get in Touch",
+      "contactIds": [
+        "phone",
+        "email",
+        "address"
+      ],
+      "copyrightText": "© {year} Finvora Aquariums & Aquascapes. All Rights Reserved. Powered by {poweredBy}.",
+      "poweredBy": {
+        "label": "Lestow",
+        "url": "https://lestow.com/"
+      }
+    }
+  },
+  "categories": {
+    "Aquarium": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "AquariumHeader1": {
+              "logoUrl": "/",
+              "homeLabel": "Finvora — back to top",
+              "navLinks": [
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "about",
+                  "label": "About Us",
+                  "url": "#about"
+                },
+                {
+                  "id": "services",
+                  "label": "Services",
+                  "url": "#services"
+                },
+                {
+                  "id": "why",
+                  "label": "Why Choose Us",
+                  "url": "#why"
+                },
+                {
+                  "id": "shop",
+                  "label": "Shop",
+                  "url": "#shop"
+                },
+                {
+                  "id": "testimonials",
+                  "label": "Reviews",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "faq",
+                  "label": "FAQ",
+                  "url": "#faq"
+                }
+              ],
+              "buttonText": "Book a Visit",
+              "buttonUrl": "#contact",
+              "mainNavLabel": "Main",
+              "mobileNavLabel": "Mobile",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "AquariumHero1": {
+              "id": "home",
+              "label": "Aquariums designed & cared for",
+              "titleTop": "A living underwater",
+              "titleAccent": "world in your home",
+              "description": "Custom aquariums, lush planted aquascapes and healthy, quarantined fish, designed for your space, installed by our aquarists and kept crystal clear with care visits every month.",
+              "primaryButton": {
+                "text": "Explore the Shop",
+                "url": "#shop"
+              },
+              "secondaryButton": {
+                "text": "Book a Free Consultation",
+                "url": "#contact"
+              },
+              "badge": {
+                "icon": "TbShieldCheck",
+                "label": "Quarantined\n& health checked"
+              },
+              "image": "/images/hero-planted-tetras.webp",
+              "imageAlt": "Rummy-nose tetras swimming over bright green aquarium plants in a deep planted tank"
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "AquariumAbout1": {
+              "id": "about",
+              "label": "About Finvora",
+              "titleTop": "Aquarists who build",
+              "titleAccent": "tanks that thrive",
+              "description": "Finvora began as a small aquascaping studio and has grown into a full aquarium team. We design each tank around the room it lives in, cycle it before a single fish goes in, and stay with you long after the install.",
+              "features": [
+                {
+                  "id": "design",
+                  "icon": "TbRuler2",
+                  "title": "Designed for your space",
+                  "text": "Every tank, stand and light is planned around your wall, your floor and the fish you love."
+                },
+                {
+                  "id": "healthy",
+                  "icon": "TbFish",
+                  "title": "Only healthy livestock",
+                  "text": "Our fish rest for 14 days in our quarantine room before they ever reach your tank."
+                }
+              ],
+              "badge": {
+                "value": "10+",
+                "label": "Years in fishkeeping"
+              },
+              "primaryImage": "/images/about-home-aquarium.webp",
+              "primaryImageAlt": "A planted home aquarium on a dark wooden stand with a cat sitting below it watching the fish",
+              "secondaryImage": "/images/about-community-tank.webp",
+              "secondaryImageAlt": "A warmly lit community aquarium with orange fish, white stones and green plants"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "AquariumServices1": {
+              "id": "services",
+              "label": "Our Services",
+              "titleTop": "Everything your aquarium",
+              "titleAccent": "needs, from glass to fish",
+              "description": "From the first sketch to the monthly water change, one team takes care of your aquarium, so it stays healthy, clear and beautiful.",
+              "items": [
+                {
+                  "id": "custom-design",
+                  "icon": "TbBox",
+                  "title": "Custom Aquarium Design",
+                  "text": "Made-to-measure tanks, cabinets and built-in walls, drawn, built and fitted for your home or office.",
+                  "price": "From ₹24,999",
+                  "image": "/images/service-custom-design-tank.webp",
+                  "imageAlt": "A tall custom built aquarium with rock walls and plants lit from above in a dark room"
+                },
+                {
+                  "id": "aquascaping",
+                  "icon": "TbPlant2",
+                  "title": "Aquascaping",
+                  "text": "Planted nature, iwagumi and jungle layouts with driftwood, stone and living plants that grow in.",
+                  "price": "From ₹8,999",
+                  "image": "/images/service-aquascaping-planted.webp",
+                  "imageAlt": "A rimless planted aquarium with driftwood, black lava rock, a white sand path and tall red and green stem plants"
+                },
+                {
+                  "id": "reef-setup",
+                  "icon": "TbDroplet",
+                  "title": "Marine & Reef Setup",
+                  "text": "Saltwater systems with live rock, corals and reef-safe fish, cycled and balanced before handover.",
+                  "price": "From ₹39,999",
+                  "image": "/images/service-reef-soft-corals.webp",
+                  "imageAlt": "Orange soft corals with tiny white polyps glowing under reef aquarium lights"
+                },
+                {
+                  "id": "maintenance",
+                  "icon": "TbTool",
+                  "title": "Care & Maintenance",
+                  "text": "Monthly visits for water tests, water changes, glass and filter cleaning and plant trims.",
+                  "price": "From ₹1,499/visit",
+                  "image": "/images/service-maintenance.webp",
+                  "imageAlt": "A father and his daughter cleaning a round glass fish bowl together at a kitchen table"
+                }
+              ]
+            }
+          }
+        },
+        "Process": {
+          "variants": {
+            "AquariumProcess1": {
+              "id": "process",
+              "label": "How It Works",
+              "titleTop": "Your dream aquarium",
+              "titleAccent": "in four simple steps",
+              "description": "A clear plan, a cycled tank and fish that arrive healthy: this is how every Finvora aquarium comes to life.",
+              "items": [
+                {
+                  "id": "consult",
+                  "icon": "TbMessage2",
+                  "title": "Free Consultation",
+                  "text": "We visit, measure your space and talk about the look, fish and budget you have in mind."
+                },
+                {
+                  "id": "design",
+                  "icon": "TbPencil",
+                  "title": "Design & Quote",
+                  "text": "You get a 3D layout of the tank, the stand, the equipment and a fixed, clear price."
+                },
+                {
+                  "id": "install",
+                  "icon": "TbTools",
+                  "title": "Install & Cycle",
+                  "text": "We build, aquascape and cycle the tank so the water is safe before any fish arrive."
+                },
+                {
+                  "id": "care",
+                  "icon": "TbHeartHandshake",
+                  "title": "Fish & Ongoing Care",
+                  "text": "Healthy fish move in, and our care plan keeps the water clear month after month."
+                }
+              ]
+            }
+          }
+        },
+        "Why": {
+          "variants": {
+            "AquariumWhy1": {
+              "id": "why",
+              "label": "Why Choose Us",
+              "titleTop": "Clear water, healthy fish,",
+              "titleAccent": "zero guesswork",
+              "description": "We look after the science behind the glass, so all you have to do is enjoy the view.",
+              "items": [
+                {
+                  "id": "quarantine",
+                  "icon": "TbShieldCheck",
+                  "title": "14-day quarantine",
+                  "text": "Every fish is checked and acclimatised in our own quarantine room."
+                },
+                {
+                  "id": "experts",
+                  "icon": "TbUserCheck",
+                  "title": "Certified aquarists",
+                  "text": "Trained aquarists design, install and service every tank we build."
+                },
+                {
+                  "id": "guarantee",
+                  "icon": "TbHeartbeat",
+                  "title": "Livestock guarantee",
+                  "text": "If a fish does not settle in its first 7 days, we replace it free."
+                },
+                {
+                  "id": "support",
+                  "icon": "TbHeadset",
+                  "title": "Help when you need it",
+                  "text": "Cloudy water or a shy fish? Call or message us, 7 days a week."
+                }
+              ],
+              "badge": {
+                "value": "98%",
+                "label": "of our tanks stay\nclear all year"
+              },
+              "image": "/images/why-aquarium-viewer.webp",
+              "imageAlt": "A person standing in the dark at a railing in front of a tall, glowing round aquarium full of fish"
+            }
+          }
+        },
+        "Shop": {
+          "variants": {
+            "AquariumShop1": {
+              "id": "shop",
+              "label": "Shop Fish & Tanks",
+              "titleTop": "Hand-picked fish",
+              "titleAccent": "and ready-made tanks",
+              "description": "Healthy freshwater and marine fish, coral packs and complete aquariums, every one checked by our aquarists before it leaves the studio.",
+              "filterLabel": "Filter the shop",
+              "allLabel": "All",
+              "sizeLabel": "Size",
+              "careLabel": "Care level",
+              "detailsText": "Enquire",
+              "detailsUrl": "#contact",
+              "categories": [
+                {
+                  "id": "freshwater",
+                  "title": "Freshwater"
+                },
+                {
+                  "id": "marine",
+                  "title": "Marine"
+                },
+                {
+                  "id": "aquariums",
+                  "title": "Aquariums"
+                }
+              ],
+              "items": [
+                {
+                  "id": "halfmoon-betta",
+                  "category": "freshwater",
+                  "tag": "Bestseller",
+                  "title": "Halfmoon Betta",
+                  "size": "6 cm",
+                  "care": "Easy",
+                  "price": "₹899",
+                  "image": "/images/shop-halfmoon-betta.webp",
+                  "imageAlt": "A red and blue halfmoon betta with long flowing fins against a dark blue background"
+                },
+                {
+                  "id": "red-discus",
+                  "category": "freshwater",
+                  "title": "Red Turquoise Discus",
+                  "size": "10 cm",
+                  "care": "Expert",
+                  "price": "₹2,199",
+                  "image": "/images/shop-red-discus.webp",
+                  "imageAlt": "A bright red discus with a fine turquoise pattern swimming between green aquarium plants"
+                },
+                {
+                  "id": "neon-tetra",
+                  "category": "freshwater",
+                  "tag": "Sale",
+                  "title": "Neon Tetra (Pack of 10)",
+                  "size": "3 cm",
+                  "care": "Easy",
+                  "price": "₹549",
+                  "oldPrice": "₹699",
+                  "image": "/images/shop-neon-tetra.webp",
+                  "imageAlt": "A school of neon tetras swimming around driftwood in a lush green planted aquarium"
+                },
+                {
+                  "id": "fancy-goldfish",
+                  "category": "freshwater",
+                  "title": "Fancy Goldfish (Pair)",
+                  "size": "8 cm",
+                  "care": "Easy",
+                  "price": "₹1,199",
+                  "image": "/images/shop-fancy-goldfish.webp",
+                  "imageAlt": "Two orange fancy goldfish with white tails swimming in a dark planted aquarium"
+                },
+                {
+                  "id": "ocellaris-clownfish",
+                  "category": "marine",
+                  "tag": "Tank bred",
+                  "title": "Ocellaris Clownfish",
+                  "size": "5 cm",
+                  "care": "Moderate",
+                  "price": "₹1,799",
+                  "image": "/images/shop-ocellaris-clownfish.webp",
+                  "imageAlt": "An orange and white ocellaris clownfish close up against a soft blurred background"
+                },
+                {
+                  "id": "coral-frag-pack",
+                  "category": "marine",
+                  "title": "Soft Coral Starter Pack",
+                  "size": "5 frags",
+                  "care": "Moderate",
+                  "price": "₹3,499",
+                  "image": "/images/shop-coral-frag-pack.webp",
+                  "imageAlt": "A marine aquarium with a large leather coral and purple live rock"
+                },
+                {
+                  "id": "nano-cube",
+                  "category": "aquariums",
+                  "tag": "New",
+                  "title": "Planted Nano Cube 30L",
+                  "size": "30 × 30 × 35 cm",
+                  "care": "Easy",
+                  "price": "₹7,999",
+                  "image": "/images/shop-nano-cube.webp",
+                  "imageAlt": "A small rimless glass cube aquarium with plants and stones under a slim LED light"
+                },
+                {
+                  "id": "planted-120",
+                  "category": "aquariums",
+                  "title": "Nature Aquarium 120",
+                  "size": "120 × 45 × 50 cm",
+                  "care": "Moderate",
+                  "price": "₹54,999",
+                  "oldPrice": "₹61,999",
+                  "image": "/images/shop-planted-120.webp",
+                  "imageAlt": "A long planted aquarium with angelfish swimming between tall green plants"
+                },
+                {
+                  "id": "cabinet-aquarium",
+                  "category": "aquariums",
+                  "title": "Home Cabinet Aquarium 60L",
+                  "size": "60 × 30 × 40 cm",
+                  "care": "Easy",
+                  "price": "₹18,499",
+                  "image": "/images/shop-cabinet-aquarium.webp",
+                  "imageAlt": "A softly lit glass aquarium with plants standing on a wooden cabinet beside a warm lamp"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "AquariumTestimonials1": {
+              "id": "testimonials",
+              "label": "Happy Fishkeepers",
+              "titleTop": "Loved by homes",
+              "titleAccent": "and offices alike",
+              "rating": 4.9,
+              "ratingText": "Average rating from 600+ happy fishkeepers",
+              "ratingLabel": "{stars} out of 5 stars",
+              "serviceLabel": "Service",
+              "items": [
+                {
+                  "id": "ramesh",
+                  "quote": "They built a 4-foot planted tank into our living room wall. Two years on the water is still crystal clear and every fish is thriving. The monthly visits are always on time.",
+                  "name": "Ramesh Iyer",
+                  "role": "Homeowner, Pune",
+                  "serviceId": "custom-design",
+                  "stars": 5,
+                  "image": "/images/review-ramesh.webp",
+                  "imageAlt": "Portrait of Ramesh Iyer smiling"
+                },
+                {
+                  "id": "pooja",
+                  "quote": "I wanted a reef tank but was scared of getting it wrong. Finvora cycled it, added the corals step by step and taught me everything. My clownfish are the stars of the house!",
+                  "name": "Pooja Rathore",
+                  "role": "First-time reef keeper, Jaipur",
+                  "serviceId": "reef-setup",
+                  "stars": 5,
+                  "image": "/images/review-pooja.webp",
+                  "imageAlt": "Portrait of Pooja Rathore smiling"
+                },
+                {
+                  "id": "harpreet",
+                  "quote": "Our clinic's aquarium calms every patient who walks in. I never touch it: the team tests the water, trims the plants and cleans the glass every month.",
+                  "name": "Harpreet Singh",
+                  "role": "Clinic owner, Chandigarh",
+                  "serviceId": "maintenance",
+                  "stars": 5,
+                  "image": "/images/review-harpreet.webp",
+                  "imageAlt": "Portrait of Harpreet Singh smiling"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "AquariumFaq1": {
+              "id": "faq",
+              "label": "FAQ",
+              "titleTop": "Questions from",
+              "titleAccent": "new fishkeepers",
+              "description": "Everything people usually ask before their first aquarium. Can’t find your answer? We’re one call away.",
+              "help": {
+                "icon": "TbHeadset",
+                "title": "Still have a question?",
+                "text": "Talk to one of our aquarists. We reply within an hour, 7 days a week.",
+                "buttonText": "Talk to an Aquarist",
+                "buttonUrl": "#contact"
+              },
+              "items": [
+                {
+                  "id": "cycle",
+                  "question": "How long before fish can go into a new aquarium?",
+                  "answer": "A new tank needs to cycle so good bacteria can build up. We cycle every tank for 2–4 weeks and test the water before any fish move in, so they arrive to safe, stable water."
+                },
+                {
+                  "id": "size",
+                  "question": "What size aquarium should I start with?",
+                  "answer": "Bigger tanks are actually easier, because the water stays stable. For a first aquarium we usually suggest 60 to 120 litres; we help you pick the size that fits your space and the fish you like."
+                },
+                {
+                  "id": "maintenance",
+                  "question": "How much care does an aquarium need?",
+                  "answer": "About 10 minutes a day for feeding and a quick look, and a water change every week or two. With our monthly care plan we handle the water tests, cleaning and plant trims for you."
+                },
+                {
+                  "id": "delivery",
+                  "question": "Do you deliver fish safely to my home?",
+                  "answer": "Yes. Fish travel in oxygenated, insulated bags with our own team, and we acclimatise them into your tank on arrival, so they settle in without stress."
+                },
+                {
+                  "id": "guarantee",
+                  "question": "What if a fish gets sick or does not settle?",
+                  "answer": "Every fish comes with a 7-day livestock guarantee. If one does not settle, we check your water for free and replace the fish at no cost."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "AquariumContact1": {
+              "id": "contact",
+              "label": "Contact Us",
+              "titleTop": "Let’s plan your",
+              "titleAccent": "perfect aquarium",
+              "description": "Book a free home or office visit, ask about a fish, or plan a full custom build. Our aquarists will get back to you within a day.",
+              "info": {
+                "title": "Visit or reach us"
+              },
+              "form": {
+                "title": "Book a Free Consultation",
+                "text": "Tell us a little about your space and we’ll call you back."
+              }
+            }
+          }
+        },
+        "EnquiryForm": {
+          "variants": {
+            "AquariumEnquiryForm1": {
+              "fields": {
+                "name": {
+                  "placeholder": "Your name",
+                  "icon": "TbUser"
+                },
+                "phone": {
+                  "placeholder": "Phone number",
+                  "icon": "TbPhone"
+                },
+                "email": {
+                  "placeholder": "Email address",
+                  "icon": "TbMail"
+                },
+                "city": {
+                  "placeholder": "Your city",
+                  "icon": "TbMapPin"
+                },
+                "service": {
+                  "placeholder": "Choose a service",
+                  "icon": "TbLayoutGrid"
+                },
+                "product": {
+                  "placeholder": "Fish or tank (optional)",
+                  "icon": "TbFish"
+                },
+                "message": {
+                  "placeholder": "Tell us about your space or the fish you love",
+                  "icon": "TbMessage2"
+                }
+              },
+              "button": "Send Request",
+              "sending": "Sending…",
+              "note": "We reply within 24 hours.",
+              "successTitle": "Thank you, {name}!",
+              "success": "Your request is in. One of our aquarists will call you within a day.",
+              "closeLabel": "Close message"
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "AquariumHeader1",
+            "Footer": "common.Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Hero",
+                  "component": "AquariumHero1"
+                },
+                {
+                  "key": "About",
+                  "component": "AquariumAbout1"
+                },
+                {
+                  "key": "Services",
+                  "component": "AquariumServices1"
+                },
+                {
+                  "key": "Process",
+                  "component": "AquariumProcess1"
+                },
+                {
+                  "key": "Why",
+                  "component": "AquariumWhy1"
+                },
+                {
+                  "key": "Shop",
+                  "component": "AquariumShop1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "AquariumTestimonials1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "AquariumFaq1"
+                },
+                {
+                  "key": "Contact",
+                  "component": "AquariumContact1"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
