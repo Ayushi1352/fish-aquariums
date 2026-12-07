@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-/** id of the landing page section a link points to ("#about" → "about") */
+/** id of the landing page section a link points to ("#about-us" → "about-us") */
 export const sectionId = (url: string) => url.replace(/^#/, "");
 
 /**

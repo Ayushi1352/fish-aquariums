@@ -91,9 +91,9 @@
           "id": "company",
           "title": "Company",
           "linkIds": [
-            "about",
-            "why",
-            "testimonials",
+            "about-us",
+            "why-choose-us",
+            "reviews",
             "faq"
           ]
         },
@@ -102,8 +102,8 @@
           "title": "Explore",
           "linkIds": [
             "services",
-            "shop",
-            "#contact"
+            "collection",
+            "#contact-us"
           ]
         }
       ],
@@ -135,9 +135,9 @@
                   "url": "#home"
                 },
                 {
-                  "id": "about",
+                  "id": "about-us",
                   "label": "About Us",
-                  "url": "#about"
+                  "url": "#about-us"
                 },
                 {
                   "id": "services",
@@ -145,19 +145,19 @@
                   "url": "#services"
                 },
                 {
-                  "id": "why",
+                  "id": "why-choose-us",
                   "label": "Why Choose Us",
-                  "url": "#why"
+                  "url": "#why-choose-us"
                 },
                 {
-                  "id": "shop",
+                  "id": "collection",
                   "label": "Collection",
-                  "url": "#shop"
+                  "url": "#collection"
                 },
                 {
-                  "id": "testimonials",
+                  "id": "reviews",
                   "label": "Reviews",
-                  "url": "#testimonials"
+                  "url": "#reviews"
                 },
                 {
                   "id": "faq",
@@ -166,7 +166,7 @@
                 }
               ],
               "buttonText": "Book a Visit",
-              "buttonUrl": "#contact",
+              "buttonUrl": "#contact-us",
               "mainNavLabel": "Main",
               "mobileNavLabel": "Mobile",
               "openMenuLabel": "Open menu",
@@ -184,11 +184,11 @@
               "description": "Custom aquariums, lush planted aquascapes and healthy, quarantined fish, designed for your space, installed by our aquarists and kept crystal clear with care visits every month.",
               "primaryButton": {
                 "text": "Explore the Collection",
-                "url": "#shop"
+                "url": "#collection"
               },
               "secondaryButton": {
                 "text": "Book a Free Consultation",
-                "url": "#contact"
+                "url": "#contact-us"
               },
               "badge": {
                 "icon": "TbShieldCheck",
@@ -202,7 +202,7 @@
         "About": {
           "variants": {
             "AquariumAbout1": {
-              "id": "about",
+              "id": "about-us",
               "label": "About Finvora",
               "titleTop": "Aquarists who build",
               "titleAccent": "tanks that thrive",
@@ -284,7 +284,7 @@
         "Process": {
           "variants": {
             "AquariumProcess1": {
-              "id": "process",
+              "id": "how-it-works",
               "label": "How It Works",
               "titleTop": "Your dream aquarium",
               "titleAccent": "in four simple steps",
@@ -321,7 +321,7 @@
         "Why": {
           "variants": {
             "AquariumWhy1": {
-              "id": "why",
+              "id": "why-choose-us",
               "label": "Why Choose Us",
               "titleTop": "Clear water, healthy fish,",
               "titleAccent": "zero guesswork",
@@ -364,7 +364,7 @@
         "Shop": {
           "variants": {
             "AquariumShop1": {
-              "id": "shop",
+              "id": "collection",
               "label": "Our Collection",
               "titleTop": "Hand-picked fish",
               "titleAccent": "and ready-made tanks",
@@ -374,7 +374,7 @@
               "sizeLabel": "Size",
               "careLabel": "Care level",
               "detailsText": "Enquire",
-              "detailsUrl": "#contact",
+              "detailsUrl": "#contact-us",
               "categories": [
                 {
                   "id": "freshwater",
@@ -489,7 +489,7 @@
         "Testimonials": {
           "variants": {
             "AquariumTestimonials1": {
-              "id": "testimonials",
+              "id": "reviews",
               "label": "Happy Fishkeepers",
               "titleTop": "Loved by homes",
               "titleAccent": "and offices alike",
@@ -543,7 +543,7 @@
                 "title": "Still have a question?",
                 "text": "Talk to one of our aquarists. We reply within an hour, 7 days a week.",
                 "buttonText": "Talk to an Aquarist",
-                "buttonUrl": "#contact"
+                "buttonUrl": "#contact-us"
               },
               "items": [
                 {
@@ -578,7 +578,7 @@
         "Contact": {
           "variants": {
             "AquariumContact1": {
-              "id": "contact",
+              "id": "contact-us",
               "label": "Contact Us",
               "titleTop": "Let’s plan your",
               "titleAccent": "perfect aquarium",

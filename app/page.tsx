@@ -17,7 +17,7 @@ const servicesData = sectionData.Services?.variants?.AquariumServices1;
 const shopData = sectionData.Shop?.variants?.AquariumShop1;
 
 /*
-  One landing page. Each section's id (templates.json) matches the menu and footer links ("#about" → id="about").
+  One landing page. Each section's id (templates.json) matches the menu and footer links ("#about-us" → id="about-us").
   The reviews name the service they booked from the services, the enquiry form lists the services and the shop's fish
   and tanks, and a shop card's "Enquire" button picks that fish or tank in the form (#contact).
 */

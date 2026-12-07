@@ -17,7 +17,7 @@ const templateData: FinvoraTemplateData = rawData;
 const sectionData = templateData.categories.Aquarium.sections;
 const commonData = templateData.common;
 const headerData = sectionData.Header?.variants?.AquariumHeader1;
-// The footer lists the header menu's links and its "Book a Visit" button (whose id is the button's link, "#contact").
+// The footer lists the header menu's links and its "Book a Visit" button (whose id is the button's link, "#contact-us").
 const footerLinks = headerData ? [...headerData.navLinks, { id: headerData.buttonUrl, label: headerData.buttonText, url: headerData.buttonUrl }] : [];
 
 const fontVariables = {
