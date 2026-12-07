@@ -172,7 +172,6 @@ export interface ShopCategory {
 export interface ShopItem {
   id: string;
   category: string;
-  tag?: string;
   title: string;
   size: string;
   care: string;
@@ -214,8 +213,6 @@ export interface TestimonialsData {
   label: string;
   titleTop: string;
   titleAccent: string;
-  rating: number;
-  ratingText: string;
   ratingLabel: string;
   serviceLabel: string;
   items: TestimonialItem[];

@@ -38,18 +38,18 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
 
         <div data-reveal>
           <SectionLabel label={data.label} light />
-          <h1 className="mt-5 font-display text-[length:min(3rem,calc((100vw-2.5rem)/10.2))] font-semibold leading-[1.02] tracking-[-0.04em] text-[var(--color-white)] sm:text-[length:min(4.6rem,calc((100vw-4rem)/10.2))] lg:mt-[2.4rem] lg:text-[8rem] lg:leading-[8rem]">
+          <h1 className="mt-5 font-display text-[length:min(2.6rem,calc((100vw-2.5rem)/10.2))] font-semibold leading-[1.02] tracking-[-0.04em] text-[var(--color-white)] sm:text-[length:min(4rem,calc((100vw-4rem)/10.2))] lg:mt-[2rem] lg:text-[6.6rem] lg:leading-[6.8rem]">
             <span className="block">{data.titleTop}</span>
             <span className={`block w-fit ${accentText(true)}`}>{data.titleAccent}</span>
           </h1>
         </div>
 
-        <div className="mt-5 grid gap-8 lg:mt-[2.8rem] lg:grid-cols-[1fr_auto] lg:items-end lg:gap-[8rem]">
+        <div className="mt-5 grid gap-8 lg:mt-[2rem] lg:grid-cols-[1fr_auto] lg:items-end lg:gap-[8rem]">
           <div data-reveal className="min-w-0">
             <p className="max-w-[36rem] font-sans text-[1rem] leading-[1.7] text-[var(--color-white-70)] sm:text-[1.1rem] lg:max-w-[62rem] lg:text-[1.55rem] lg:leading-[2.55rem]">
               {data.description}
             </p>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:mt-[3.2rem] lg:gap-[1.2rem]">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row lg:mt-[4.6rem] lg:gap-[1.2rem]">
               <a href={data.primaryButton.url} className={`${buttonClass} ${buttonSize}`}>
                 {data.primaryButton.text}
                 <Icon name="TbArrowRight" className={`${buttonArrow} size-5 lg:size-[1.6rem]`} strokeWidth={2.2} />

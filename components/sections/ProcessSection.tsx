@@ -13,7 +13,7 @@ export const ProcessSection = ({ data }: { data?: ProcessData }) => {
   if (!data) return null;
 
   return (
-    <section id={data.id} className={sectionScroll} style={{ paddingBlock: "calc(var(--section-gap) * 0.75)" }}>
+    <section id={data.id} className={`${sectionScroll} py-[var(--section-gap)]`}>
       <div className={pageX}>
         <SectionHeading label={data.label} titleTop={data.titleTop} titleAccent={data.titleAccent} description={data.description} align="center" breakAccent />
 

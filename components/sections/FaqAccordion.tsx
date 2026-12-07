@@ -15,7 +15,7 @@ export const FaqAccordion = ({ items }: { items: FaqItem[] }) => {
   const baseId = useId();
 
   return (
-    <ul data-reveal className="flex flex-col gap-3 lg:gap-[1.4rem]">
+    <ul data-reveal className="flex flex-col gap-3 lg:flex-1 lg:justify-between lg:gap-[1rem]">
       {items.map((item, index) => {
         const expanded = open === item.id;
         const buttonId = `${baseId}-${item.id}-question`;
@@ -36,24 +36,24 @@ export const FaqAccordion = ({ items }: { items: FaqItem[] }) => {
                 aria-expanded={expanded}
                 aria-controls={panelId}
                 onClick={() => setOpen(expanded ? null : item.id)}
-                className="group flex w-full items-center gap-3.5 p-4 text-left sm:gap-4 sm:p-5 lg:gap-[2rem] lg:px-[2.4rem] lg:py-[2.2rem]"
+                className="group flex w-full items-center gap-3.5 p-4 text-left sm:gap-4 sm:p-5 lg:gap-[1.6rem] lg:px-[2rem] lg:py-[1.5rem]"
               >
                 <span
-                  className={`grid size-9 shrink-0 place-items-center rounded-full font-display text-[0.9rem] font-semibold transition-colors duration-300 lg:size-[4rem] lg:text-[1.3rem] ${
+                  className={`grid size-9 shrink-0 place-items-center rounded-full font-display text-[0.9rem] font-semibold transition-colors duration-300 lg:size-[3.4rem] lg:text-[1.15rem] ${
                     expanded ? "bg-[var(--color-ink)] text-[var(--color-aqua)]" : "bg-[var(--color-bg-tint)] text-[var(--color-text-soft)]"
                   }`}
                 >
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <span className="flex-1 font-display text-[1.05rem] font-semibold leading-snug tracking-[-0.02em] text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-aqua-deep)] sm:text-[1.15rem] lg:text-[1.8rem]">
+                <span className="flex-1 font-display text-[1.05rem] font-semibold leading-snug tracking-[-0.02em] text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-aqua-deep)] sm:text-[1.15rem] lg:text-[1.5rem]">
                   {item.question}
                 </span>
                 <span
-                  className={`grid size-9 shrink-0 place-items-center rounded-full transition-[background-color,color] duration-300 lg:size-[3.8rem] ${
+                  className={`grid size-9 shrink-0 place-items-center rounded-full transition-[background-color,color] duration-300 lg:size-[3.2rem] ${
                     expanded ? "bg-[linear-gradient(110deg,var(--color-aqua),var(--color-sky))] text-[var(--color-ink)]" : "bg-[var(--color-bg-main)] text-[var(--color-ink)]"
                   }`}
                 >
-                  <Icon name="TbPlus" className={`size-4 transition-transform duration-500 lg:size-[1.6rem] ${expanded ? "rotate-[135deg]" : ""}`} strokeWidth={2.2} />
+                  <Icon name="TbPlus" className={`size-4 transition-transform duration-500 lg:size-[1.4rem] ${expanded ? "rotate-[135deg]" : ""}`} strokeWidth={2.2} />
                 </span>
               </button>
             </h3>
@@ -64,7 +64,7 @@ export const FaqAccordion = ({ items }: { items: FaqItem[] }) => {
               className={`grid transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${expanded ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
             >
               <div className={`min-h-0 overflow-hidden transition-[visibility] duration-500 ${expanded ? "visible" : "invisible"}`}>
-                <p className="pb-5 pl-[4.25rem] pr-5 font-sans text-[0.95rem] leading-[1.7] text-[var(--color-text-soft)] sm:pl-[4.75rem] sm:pr-16 lg:pb-[2.6rem] lg:pl-[8.4rem] lg:pr-[8rem] lg:text-[1.32rem] lg:leading-[2.2rem]">
+                <p className="pb-5 pl-[4.25rem] pr-5 font-sans text-[0.95rem] leading-[1.7] text-[var(--color-text-soft)] sm:pl-[4.75rem] sm:pr-16 lg:pb-[1.8rem] lg:pl-[7rem] lg:pr-[6.8rem] lg:text-[1.2rem] lg:leading-[1.95rem]">
                   {item.answer}
                 </p>
               </div>

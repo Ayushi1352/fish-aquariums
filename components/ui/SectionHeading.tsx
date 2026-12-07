@@ -23,12 +23,13 @@ type SectionLabelProps = {
 };
 
 /**
- * Small spaced capitals after a glowing aqua dot, on a pill: "• OUR SERVICES". A white pill with a thin line and deep
+ * Small spaced capitals after a glowing aqua dot, on a pill: "• OUR SERVICES". Always one line: on phones every label
+ * shares one size that shrinks with the screen, so the longest (the hero's) still fits. A white pill with a thin line and deep
  * aqua text on the pearl page, a glass pill with aqua text on the dark panels.
  */
 export const SectionLabel = ({ label, light }: SectionLabelProps) => (
   <p
-    className={`inline-flex items-center gap-2.5 rounded-full border px-3.5 py-2 font-sans text-[0.72rem] font-bold uppercase leading-none tracking-[0.18em] sm:text-[0.76rem] lg:gap-[0.9rem] lg:border-[0.0625rem] lg:px-[1.4rem] lg:py-[0.85rem] lg:text-[1.02rem] ${
+    className={`inline-flex items-center gap-2.5 rounded-full border px-3.5 py-2 whitespace-nowrap font-sans text-[length:min(0.72rem,calc((100vw-6rem)/29))] font-bold uppercase leading-none tracking-[0.14em] sm:text-[0.76rem] sm:tracking-[0.18em] lg:gap-[0.9rem] lg:border-[0.0625rem] lg:px-[1.4rem] lg:py-[0.85rem] lg:text-[1.02rem] ${
       light
         ? "border-[var(--color-glass-line)] bg-[var(--color-glass)] text-[var(--color-aqua)] backdrop-blur-md"
         : "border-[var(--color-border)] bg-[var(--color-white)] text-[var(--color-aqua-deep)]"

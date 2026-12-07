@@ -151,7 +151,7 @@
                 },
                 {
                   "id": "shop",
-                  "label": "Shop",
+                  "label": "Collection",
                   "url": "#shop"
                 },
                 {
@@ -183,7 +183,7 @@
               "titleAccent": "world in your home",
               "description": "Custom aquariums, lush planted aquascapes and healthy, quarantined fish, designed for your space, installed by our aquarists and kept crystal clear with care visits every month.",
               "primaryButton": {
-                "text": "Explore the Shop",
+                "text": "Explore the Collection",
                 "url": "#shop"
               },
               "secondaryButton": {
@@ -244,8 +244,8 @@
                 {
                   "id": "custom-design",
                   "icon": "TbBox",
-                  "title": "Custom Aquarium Design",
-                  "text": "Made-to-measure tanks, cabinets and built-in walls, drawn, built and fitted for your home or office.",
+                  "title": "Custom Tanks",
+                  "text": "Made-to-measure tanks and cabinets, built for your space.",
                   "price": "From ₹24,999",
                   "image": "/images/service-custom-design-tank.webp",
                   "imageAlt": "A tall custom built aquarium with rock walls and plants lit from above in a dark room"
@@ -254,7 +254,7 @@
                   "id": "aquascaping",
                   "icon": "TbPlant2",
                   "title": "Aquascaping",
-                  "text": "Planted nature, iwagumi and jungle layouts with driftwood, stone and living plants that grow in.",
+                  "text": "Planted layouts with driftwood, stone and living plants.",
                   "price": "From ₹8,999",
                   "image": "/images/service-aquascaping-planted.webp",
                   "imageAlt": "A rimless planted aquarium with driftwood, black lava rock, a white sand path and tall red and green stem plants"
@@ -262,8 +262,8 @@
                 {
                   "id": "reef-setup",
                   "icon": "TbDroplet",
-                  "title": "Marine & Reef Setup",
-                  "text": "Saltwater systems with live rock, corals and reef-safe fish, cycled and balanced before handover.",
+                  "title": "Reef Setup",
+                  "text": "Saltwater tanks with live rock, corals and reef-safe fish.",
                   "price": "From ₹39,999",
                   "image": "/images/service-reef-soft-corals.webp",
                   "imageAlt": "Orange soft corals with tiny white polyps glowing under reef aquarium lights"
@@ -271,8 +271,8 @@
                 {
                   "id": "maintenance",
                   "icon": "TbTool",
-                  "title": "Care & Maintenance",
-                  "text": "Monthly visits for water tests, water changes, glass and filter cleaning and plant trims.",
+                  "title": "Maintenance",
+                  "text": "Monthly water tests, glass cleaning and plant trims.",
                   "price": "From ₹1,499/visit",
                   "image": "/images/service-maintenance.webp",
                   "imageAlt": "A father and his daughter cleaning a round glass fish bowl together at a kitchen table"
@@ -365,11 +365,11 @@
           "variants": {
             "AquariumShop1": {
               "id": "shop",
-              "label": "Shop Fish & Tanks",
+              "label": "Our Collection",
               "titleTop": "Hand-picked fish",
               "titleAccent": "and ready-made tanks",
               "description": "Healthy freshwater and marine fish, coral packs and complete aquariums, every one checked by our aquarists before it leaves the studio.",
-              "filterLabel": "Filter the shop",
+              "filterLabel": "Filter the collection",
               "allLabel": "All",
               "sizeLabel": "Size",
               "careLabel": "Care level",
@@ -393,7 +393,6 @@
                 {
                   "id": "halfmoon-betta",
                   "category": "freshwater",
-                  "tag": "Bestseller",
                   "title": "Halfmoon Betta",
                   "size": "6 cm",
                   "care": "Easy",
@@ -414,7 +413,6 @@
                 {
                   "id": "neon-tetra",
                   "category": "freshwater",
-                  "tag": "Sale",
                   "title": "Neon Tetra (Pack of 10)",
                   "size": "3 cm",
                   "care": "Easy",
@@ -436,7 +434,6 @@
                 {
                   "id": "ocellaris-clownfish",
                   "category": "marine",
-                  "tag": "Tank bred",
                   "title": "Ocellaris Clownfish",
                   "size": "5 cm",
                   "care": "Moderate",
@@ -457,7 +454,6 @@
                 {
                   "id": "nano-cube",
                   "category": "aquariums",
-                  "tag": "New",
                   "title": "Planted Nano Cube 30L",
                   "size": "30 × 30 × 35 cm",
                   "care": "Easy",
@@ -497,8 +493,6 @@
               "label": "Happy Fishkeepers",
               "titleTop": "Loved by homes",
               "titleAccent": "and offices alike",
-              "rating": 4.9,
-              "ratingText": "Average rating from 600+ happy fishkeepers",
               "ratingLabel": "{stars} out of 5 stars",
               "serviceLabel": "Service",
               "items": [

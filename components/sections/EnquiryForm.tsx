@@ -14,7 +14,7 @@ import { PRODUCT_EVENT } from "@/components/ui/productEvents";
  */
 const base =
   "peer w-full appearance-none rounded-2xl border border-transparent bg-[var(--color-bg-main)] pl-11 pr-5 font-sans text-[0.95rem] font-medium text-[var(--color-ink)] outline-none transition-[background-color,border-color,box-shadow] placeholder:text-[var(--color-text-muted)] hover:border-[var(--color-border-strong)] focus:border-[var(--color-aqua-deep)] focus:bg-[var(--color-white)] focus:shadow-[0_0_0_4px_var(--color-ring)] lg:rounded-[1.2rem] lg:border-[0.0625rem] lg:pl-[4.4rem] lg:pr-[1.6rem] lg:text-[1.3rem] lg:focus:shadow-[0_0_0_0.3rem_var(--color-ring)]";
-const field = `${base} h-[3.25rem] lg:h-[4.8rem]`;
+const field = `${base} h-[3.25rem] lg:h-[4.2rem]`;
 const iconClass =
   "pointer-events-none absolute left-4 size-[1.1rem] text-[var(--color-text-muted)] transition-colors peer-focus:text-[var(--color-aqua-deep)] lg:left-[1.5rem] lg:size-[1.6rem]";
 /** muted text in a list until a choice is made */
@@ -104,7 +104,7 @@ export const EnquiryForm = ({ data, services, products }: { data: EnquiryFormDat
       onSubmit={submit.onSubmit}
       onInput={submit.onInput}
       aria-busy={submit.sending}
-      className="mt-6 grid gap-3.5 sm:grid-cols-2 sm:gap-4 lg:mt-[2.2rem] lg:gap-[1.2rem]"
+      className="mt-6 grid gap-3.5 sm:grid-cols-2 sm:gap-4 lg:mt-[1.4rem] lg:flex-1 lg:grid-rows-[auto_auto_auto_1fr_auto] lg:gap-[0.9rem]"
     >
       <Field name="name" field={fields.name} autoComplete="name" />
       <Field name="phone" type="tel" field={fields.phone} autoComplete="tel" />
@@ -115,8 +115,8 @@ export const EnquiryForm = ({ data, services, products }: { data: EnquiryFormDat
 
       <label className="relative flex sm:col-span-2">
         <span className="sr-only">{fields.message.placeholder}</span>
-        <textarea name="message" rows={4} placeholder={fields.message.placeholder} className={`${base} h-32 resize-y py-3.5 lg:h-[10rem] lg:py-[1.3rem]`} />
-        <Icon name={fields.message.icon} className={`${iconClass} top-4 lg:top-[1.6rem]`} strokeWidth={1.7} />
+        <textarea name="message" rows={4} placeholder={fields.message.placeholder} className={`${base} h-32 resize-y py-3.5 lg:h-full lg:min-h-[6rem] lg:resize-none lg:py-[1.1rem]`} />
+        <Icon name={fields.message.icon} className={`${iconClass} top-4 lg:top-[1.3rem]`} strokeWidth={1.7} />
       </label>
 
       {submit.showMessage ? (
