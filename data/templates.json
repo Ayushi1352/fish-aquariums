@@ -2,8 +2,8 @@
   "common": {
     "theme": {
       "fonts": {
-        "primary": "var(--font-jakarta)",
-        "display": "var(--font-bricolage)"
+        "primary": "var(--font-red-hat-text)",
+        "display": "var(--font-red-hat-display)"
       }
     },
     "metadata": {
@@ -210,25 +210,17 @@
               "features": [
                 {
                   "id": "design",
-                  "icon": "TbRuler2",
                   "title": "Designed for your space",
                   "text": "Every tank, stand and light is planned around your wall, your floor and the fish you love."
                 },
                 {
                   "id": "healthy",
-                  "icon": "TbFish",
                   "title": "Only healthy livestock",
                   "text": "Our fish rest for 14 days in our quarantine room before they ever reach your tank."
                 }
               ],
-              "badge": {
-                "value": "10+",
-                "label": "Years in fishkeeping"
-              },
               "primaryImage": "/images/about-home-aquarium.webp",
-              "primaryImageAlt": "A planted home aquarium on a dark wooden stand with a cat sitting below it watching the fish",
-              "secondaryImage": "/images/about-community-tank.webp",
-              "secondaryImageAlt": "A warmly lit community aquarium with orange fish, white stones and green plants"
+              "primaryImageAlt": "A planted home aquarium on a dark wooden stand with a cat sitting below it watching the fish"
             }
           }
         },
@@ -246,7 +238,7 @@
                   "icon": "TbBox",
                   "title": "Custom Tanks",
                   "text": "Made-to-measure tanks and cabinets, built for your space.",
-                  "price": "From ₹24,999",
+                  "price": "From $1,499",
                   "image": "/images/service-custom-design-tank.webp",
                   "imageAlt": "A tall custom built aquarium with rock walls and plants lit from above in a dark room"
                 },
@@ -255,7 +247,7 @@
                   "icon": "TbPlant2",
                   "title": "Aquascaping",
                   "text": "Planted layouts with driftwood, stone and living plants.",
-                  "price": "From ₹8,999",
+                  "price": "From $499",
                   "image": "/images/service-aquascaping-planted.webp",
                   "imageAlt": "A rimless planted aquarium with driftwood, black lava rock, a white sand path and tall red and green stem plants"
                 },
@@ -264,7 +256,7 @@
                   "icon": "TbDroplet",
                   "title": "Reef Setup",
                   "text": "Saltwater tanks with live rock, corals and reef-safe fish.",
-                  "price": "From ₹39,999",
+                  "price": "From $2,499",
                   "image": "/images/service-reef-soft-corals.webp",
                   "imageAlt": "Orange soft corals with tiny white polyps glowing under reef aquarium lights"
                 },
@@ -273,7 +265,7 @@
                   "icon": "TbTool",
                   "title": "Maintenance",
                   "text": "Monthly water tests, glass cleaning and plant trims.",
-                  "price": "From ₹1,499/visit",
+                  "price": "From $99/visit",
                   "image": "/images/service-maintenance.webp",
                   "imageAlt": "A father and his daughter cleaning a round glass fish bowl together at a kitchen table"
                 }
@@ -365,122 +357,54 @@
           "variants": {
             "AquariumShop1": {
               "id": "collection",
-              "label": "Our Collection",
               "titleTop": "Hand-picked fish",
               "titleAccent": "and ready-made tanks",
               "description": "Healthy freshwater and marine fish, coral packs and complete aquariums, every one checked by our aquarists before it leaves the studio.",
-              "filterLabel": "Filter the collection",
-              "allLabel": "All",
-              "sizeLabel": "Size",
-              "careLabel": "Care level",
               "detailsText": "Enquire",
               "detailsUrl": "#contact-us",
-              "categories": [
-                {
-                  "id": "freshwater",
-                  "title": "Freshwater"
-                },
-                {
-                  "id": "marine",
-                  "title": "Marine"
-                },
-                {
-                  "id": "aquariums",
-                  "title": "Aquariums"
-                }
-              ],
               "items": [
                 {
                   "id": "halfmoon-betta",
-                  "category": "freshwater",
                   "title": "Halfmoon Betta",
-                  "size": "6 cm",
-                  "care": "Easy",
-                  "price": "₹899",
+                  "price": "$35",
                   "image": "/images/shop-halfmoon-betta.webp",
                   "imageAlt": "A red and blue halfmoon betta with long flowing fins against a dark blue background"
                 },
                 {
                   "id": "red-discus",
-                  "category": "freshwater",
                   "title": "Red Turquoise Discus",
-                  "size": "10 cm",
-                  "care": "Expert",
-                  "price": "₹2,199",
+                  "price": "$89",
                   "image": "/images/shop-red-discus.webp",
                   "imageAlt": "A bright red discus with a fine turquoise pattern swimming between green aquarium plants"
                 },
                 {
                   "id": "neon-tetra",
-                  "category": "freshwater",
                   "title": "Neon Tetra (Pack of 10)",
-                  "size": "3 cm",
-                  "care": "Easy",
-                  "price": "₹549",
-                  "oldPrice": "₹699",
+                  "price": "$29",
+                  "oldPrice": "$39",
                   "image": "/images/shop-neon-tetra.webp",
                   "imageAlt": "A school of neon tetras swimming around driftwood in a lush green planted aquarium"
                 },
                 {
                   "id": "fancy-goldfish",
-                  "category": "freshwater",
                   "title": "Fancy Goldfish (Pair)",
-                  "size": "8 cm",
-                  "care": "Easy",
-                  "price": "₹1,199",
+                  "price": "$59",
                   "image": "/images/shop-fancy-goldfish.webp",
                   "imageAlt": "Two orange fancy goldfish with white tails swimming in a dark planted aquarium"
                 },
                 {
                   "id": "ocellaris-clownfish",
-                  "category": "marine",
                   "title": "Ocellaris Clownfish",
-                  "size": "5 cm",
-                  "care": "Moderate",
-                  "price": "₹1,799",
+                  "price": "$45",
                   "image": "/images/shop-ocellaris-clownfish.webp",
                   "imageAlt": "An orange and white ocellaris clownfish close up against a soft blurred background"
                 },
                 {
                   "id": "coral-frag-pack",
-                  "category": "marine",
                   "title": "Soft Coral Starter Pack",
-                  "size": "5 frags",
-                  "care": "Moderate",
-                  "price": "₹3,499",
+                  "price": "$149",
                   "image": "/images/shop-coral-frag-pack.webp",
                   "imageAlt": "A marine aquarium with a large leather coral and purple live rock"
-                },
-                {
-                  "id": "nano-cube",
-                  "category": "aquariums",
-                  "title": "Planted Nano Cube 30L",
-                  "size": "30 × 30 × 35 cm",
-                  "care": "Easy",
-                  "price": "₹7,999",
-                  "image": "/images/shop-nano-cube.webp",
-                  "imageAlt": "A small rimless glass cube aquarium with plants and stones under a slim LED light"
-                },
-                {
-                  "id": "planted-120",
-                  "category": "aquariums",
-                  "title": "Nature Aquarium 120",
-                  "size": "120 × 45 × 50 cm",
-                  "care": "Moderate",
-                  "price": "₹54,999",
-                  "oldPrice": "₹61,999",
-                  "image": "/images/shop-planted-120.webp",
-                  "imageAlt": "A long planted aquarium with angelfish swimming between tall green plants"
-                },
-                {
-                  "id": "cabinet-aquarium",
-                  "category": "aquariums",
-                  "title": "Home Cabinet Aquarium 60L",
-                  "size": "60 × 30 × 40 cm",
-                  "care": "Easy",
-                  "price": "₹18,499",
-                  "image": "/images/shop-cabinet-aquarium.webp",
-                  "imageAlt": "A softly lit glass aquarium with plants standing on a wooden cabinet beside a warm lamp"
                 }
               ]
             }

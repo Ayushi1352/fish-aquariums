@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import type { Metadata } from "next";
-import { Bricolage_Grotesque, Plus_Jakarta_Sans } from "next/font/google";
+import { Red_Hat_Display, Red_Hat_Text } from "next/font/google";
 import rawData from "@/data/templates.json";
 import type { FinvoraTemplateData } from "@/types/templates.types";
 import { Header } from "@/components/common/Header";
@@ -8,10 +8,10 @@ import { Footer } from "@/components/common/Footer";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import "./globals.css";
 
-// Bricolage Grotesque (a lively, slightly quirky grotesk) sets the titles and figures, Plus Jakarta Sans everything else.
-// Both are variable fonts, so they carry every weight.
-const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], fallback: ["Arial", "sans-serif"], variable: "--font-jakarta" });
-const bricolage = Bricolage_Grotesque({ subsets: ["latin"], fallback: ["Arial", "sans-serif"], variable: "--font-bricolage" });
+// Red Hat Display (a round, geometric sans in the spirit of Poppins) sets the titles and figures, its sister Red Hat
+// Text (the same shapes, drawn for small sizes) everything else. Both are variable fonts, so they carry every weight.
+const redHatText = Red_Hat_Text({ subsets: ["latin"], fallback: ["Arial", "sans-serif"], variable: "--font-red-hat-text" });
+const redHatDisplay = Red_Hat_Display({ subsets: ["latin"], fallback: ["Arial", "sans-serif"], variable: "--font-red-hat-display" });
 
 const templateData: FinvoraTemplateData = rawData;
 const sectionData = templateData.categories.Aquarium.sections;
@@ -39,7 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       // Root font size: 16px, and from 1024px up it follows a 1920px canvas (1rem = 1/120 of the screen, at most 16px),
       // so 1920px, 1440px and 1024px screens show exactly the same layout, only scaled.
       // Every size on the page is in rem, so it all scales together. Menu links scroll smoothly to their section.
-      className={`${jakarta.variable} ${bricolage.variable} h-full text-[16px] lg:text-[length:min(16px,calc(100vw/120))] scroll-smooth antialiased [&_:where(a[href],button:not(:disabled),select,summary,[role=button])]:cursor-pointer motion-reduce:scroll-auto motion-reduce:[&_*]:!duration-[0.01ms]`}
+      className={`${redHatText.variable} ${redHatDisplay.variable} h-full text-[16px] lg:text-[length:min(16px,calc(100vw/120))] scroll-smooth antialiased [&_:where(a[href],button:not(:disabled),select,summary,[role=button])]:cursor-pointer motion-reduce:scroll-auto motion-reduce:[&_*]:!duration-[0.01ms]`}
     >
       <body className="min-h-full bg-[var(--color-bg-backdrop)] font-sans text-[var(--color-text)] selection:bg-[var(--color-aqua)] selection:text-[var(--color-ink)]">
         {/*

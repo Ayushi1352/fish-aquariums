@@ -104,21 +104,21 @@ export interface FeatureItem {
   text: string;
 }
 
+export interface AboutFeature {
+  id: string;
+  title: string;
+  text: string;
+}
+
 export interface AboutData {
   id: string;
   label: string;
   titleTop: string;
   titleAccent: string;
   description: string;
-  features: FeatureItem[];
-  badge: {
-    value: string;
-    label: string;
-  };
+  features: AboutFeature[];
   primaryImage: string;
   primaryImageAlt: string;
-  secondaryImage: string;
-  secondaryImageAlt: string;
 }
 
 export interface ServiceItem {
@@ -164,17 +164,9 @@ export interface WhyData {
   imageAlt: string;
 }
 
-export interface ShopCategory {
-  id: string;
-  title: string;
-}
-
 export interface ShopItem {
   id: string;
-  category: string;
   title: string;
-  size: string;
-  care: string;
   price: string;
   oldPrice?: string;
   image: string;
@@ -183,17 +175,11 @@ export interface ShopItem {
 
 export interface ShopData {
   id: string;
-  label: string;
   titleTop: string;
   titleAccent: string;
   description: string;
-  filterLabel: string;
-  allLabel: string;
-  sizeLabel: string;
-  careLabel: string;
   detailsText: string;
   detailsUrl: string;
-  categories: ShopCategory[];
   items: ShopItem[];
 }
 

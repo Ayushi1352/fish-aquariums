@@ -4,7 +4,7 @@ import { Icon } from "@/components/ui/Icon";
 import { Bubbles, Glow } from "@/components/ui/Bubbles";
 import { SectionLabel } from "@/components/ui/SectionHeading";
 import { buttonArrow, buttonClass, buttonSize, ghostButtonClass } from "@/components/ui/buttonStyles";
-import { accentText, panelInner, panelOuter } from "@/components/ui/layout";
+import { accentText, descriptionSize, panelInner, panelOuter } from "@/components/ui/layout";
 
 /**
  * The first tank: a deep-sea panel filled edge to edge by the planted tank photo, darkened from the left (from the
@@ -46,7 +46,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
 
         <div className="mt-5 grid gap-8 lg:mt-[2rem] lg:grid-cols-[1fr_auto] lg:items-end lg:gap-[8rem]">
           <div data-reveal className="min-w-0">
-            <p className="max-w-[36rem] font-sans text-[1rem] leading-[1.7] text-[var(--color-white-70)] sm:text-[1.1rem] lg:max-w-[62rem] lg:text-[1.55rem] lg:leading-[2.55rem]">
+            <p className={`max-w-[36rem] font-sans text-[var(--color-white-70)] lg:max-w-[62rem] ${descriptionSize}`}>
               {data.description}
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row lg:mt-[4.6rem] lg:gap-[1.2rem]">

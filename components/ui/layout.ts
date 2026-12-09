@@ -24,3 +24,16 @@ export const accentText = (light: boolean) =>
       ? "bg-[linear-gradient(100deg,var(--color-aqua),var(--color-sky))]"
       : "bg-[linear-gradient(100deg,var(--color-aqua-deep),var(--color-sky-deep))]"
   }`;
+
+/**
+ * A catalogue-style section title (Shop, About): deep-sea ink with its second line in a muted ink, no gradient. It
+ * shrinks with the screen on phones and tablets so each line fits; from 1024px up the canvas size.
+ */
+export const catalogTitle =
+  "font-display text-[length:min(2.4rem,calc((100vw-2.5rem)/13.6))] font-semibold leading-[1.08] tracking-[-0.03em] text-[var(--color-ink)] sm:text-[length:min(3.2rem,calc((100vw-4rem)/13.6))] lg:text-[5rem] lg:leading-[5.4rem]";
+
+/** Size of every description on the page (the hero's, each section's intro and the reviews): one size everywhere */
+export const descriptionSize = "text-[1rem] leading-[1.7] sm:text-[1.1rem] lg:text-[1.55rem] lg:leading-[2.55rem]";
+
+/** The intro under or beside a catalogue-style title */
+export const catalogIntro = `font-sans text-[var(--color-text-soft)] ${descriptionSize}`;

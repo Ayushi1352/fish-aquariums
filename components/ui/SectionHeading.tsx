@@ -1,4 +1,4 @@
-import { accentText } from "@/components/ui/layout";
+import { accentText, descriptionSize } from "@/components/ui/layout";
 
 /*
   Sizes from 1024px up are set on a 1920px canvas: 1 canvas pixel = 0.0625rem
@@ -13,9 +13,6 @@ import { accentText } from "@/components/ui/layout";
  */
 const titleSize =
   "text-[length:min(2.4rem,calc((100vw-2.5rem)/13.6))] leading-[1.08] sm:text-[length:min(3.2rem,calc((100vw-4rem)/13.6))] lg:text-[5rem] lg:leading-[5.4rem]";
-
-/** Size of the text under a title */
-const introSize = "text-base leading-[1.7] sm:text-[1.05rem] lg:text-[1.45rem] lg:leading-[2.4rem]";
 
 type SectionLabelProps = {
   label: string;
@@ -82,7 +79,7 @@ export const SectionHeading = ({ label, titleTop, titleAccent, description, alig
       </div>
       {description && (
         <p
-          className={`mt-4 font-sans ${introSize} ${
+          className={`mt-4 font-sans ${descriptionSize} ${
             center ? "max-w-[40rem] lg:mt-[1.6rem] lg:max-w-[64rem]" : split ? "max-w-[40rem] lg:mt-0 lg:max-w-none lg:pb-[0.6rem]" : "max-w-[40rem] lg:mt-[1.6rem] lg:max-w-[58rem]"
           } ${light ? "text-[var(--color-white-70)]" : "text-[var(--color-text-soft)]"}`}
         >

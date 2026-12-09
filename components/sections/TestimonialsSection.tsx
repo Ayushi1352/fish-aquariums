@@ -3,7 +3,7 @@ import type { ServiceItem, TestimonialItem, TestimonialsData } from "@/types/tem
 import { Icon } from "@/components/ui/Icon";
 import { Glow } from "@/components/ui/Bubbles";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { panelInner, panelOuter, sectionScroll } from "@/components/ui/layout";
+import { descriptionSize, panelInner, panelOuter, sectionScroll } from "@/components/ui/layout";
 import { fill } from "@/components/ui/text";
 
 /** A row of amber stars */
@@ -36,7 +36,7 @@ const Review = ({ item, data, service }: ReviewProps) => (
     />
     <Stars count={item.stars} label={fill(data.ratingLabel, { stars: item.stars })} className="size-4 lg:size-[1.5rem]" />
     <blockquote
-      className="mt-4 flex-1 font-sans text-[0.95rem] leading-[1.65] text-[var(--color-text)] transition-colors duration-500 group-hover:text-[var(--color-white)] lg:mt-[1.6rem] lg:text-[1.15rem] lg:leading-[1.9rem]"
+      className={`mt-4 flex-1 font-sans text-[var(--color-text)] transition-colors duration-500 group-hover:text-[var(--color-white)] lg:mt-[1.6rem] ${descriptionSize}`}
     >
       “{item.quote}”
     </blockquote>
