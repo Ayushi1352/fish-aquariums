@@ -31,7 +31,7 @@ export const Footer = async ({ data, company, links = [] }: { data?: FooterData;
 
   return (
     <footer className={`${panelOuter} pb-2 sm:pb-3 md:pb-4 lg:pb-[2.4rem]`} style={{ paddingTop: "var(--section-gap)" }}>
-      <div className="relative isolate overflow-hidden rounded-[1.75rem] bg-[var(--color-abyss)] px-3 text-[var(--color-white)] sm:rounded-[2.2rem] sm:px-5 md:px-6 lg:rounded-[3.2rem] lg:px-[5.6rem]">
+      <div className="relative isolate overflow-hidden rounded-[1.75rem] bg-[var(--color-abyss)] px-3 text-[var(--color-white)] sm:rounded-[2.2rem] sm:px-5 md:px-6 lg:rounded-[3.2rem] lg:px-[max(5.6rem,calc((100%-104rem)/2))]">
         <Glow className="-right-32 -top-40 size-[24rem] lg:-right-[14rem] lg:-top-[24rem] lg:size-[50rem]" />
         <Bubbles count={6} />
 

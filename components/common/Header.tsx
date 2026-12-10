@@ -54,13 +54,14 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
 
   return (
     <header
-      className={`fixed inset-x-0 z-40 mx-auto max-w-[120rem] transition-[top,padding] duration-500 ${solid ? "top-0 px-0" : "top-4 px-4 sm:px-6 md:px-8 lg:top-[4rem] lg:px-[4.4rem]"}`}
+      className={`fixed inset-x-0 z-40 transition-[top,padding] duration-500 ${solid ? "top-0 px-0" : "top-4 px-4 sm:px-6 md:px-8 lg:top-[4rem] lg:px-[max(4.4rem,calc((100%-111.2rem)/2))]"}`}
     >
-      {/* once the page scrolls the pill flattens into a full-width bar stuck to the top, its content in line with the page's */}
+      {/* once the page scrolls the pill flattens into a full-width bar stuck to the top, its content in line with the page's
+          (past 1920px the bar still spans the screen; the pill and the bar's content stay on the 1920px canvas, centred) */}
       <div
         className={`flex h-16 items-center gap-4 border backdrop-blur-xl transition-[background-color,box-shadow,border-color,border-radius,padding] duration-500 lg:h-[6.4rem] lg:border-[0.0625rem] ${
           solid
-            ? "rounded-none border-x-transparent border-b-[var(--color-border)] border-t-transparent bg-[var(--color-glass-light)] pl-5 pr-3 shadow-[0_1.2rem_3rem_-1.6rem_var(--color-shadow-strong)] sm:pl-8 sm:pr-6 md:px-10 lg:px-[8rem]"
+            ? "rounded-none border-x-transparent border-b-[var(--color-border)] border-t-transparent bg-[var(--color-glass-light)] pl-5 pr-3 shadow-[0_1.2rem_3rem_-1.6rem_var(--color-shadow-strong)] sm:pl-8 sm:pr-6 md:px-10 lg:px-[max(8rem,calc((100%-104rem)/2))]"
             : "rounded-full border-[var(--color-glass-line)] bg-[var(--color-glass)] pl-5 pr-2 sm:pl-6 lg:pl-[2.8rem] lg:pr-[0.8rem]"
         }`}
       >
